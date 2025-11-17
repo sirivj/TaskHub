@@ -11,7 +11,7 @@ Built as the final project for **CS50P**, it allows you to **add, update, delete
 
 ---
 
-## ✨ Features
+##  Features
 
 - **Add a Task** → Create tasks with descriptions. Each task gets a unique ID and a default `todo` status.
 - **Update a Task** → Modify the description or status of a task.
@@ -22,7 +22,7 @@ Built as the final project for **CS50P**, it allows you to **add, update, delete
   - **status**: `todo`, `in-progress`, `done`, or `all`
   - **date**: filter by creation date with operators `<`, `>`, `=`
 
-## 🗂 Project Structure
+##  Project Structure
 
 - **taskly.py** → Core CLI implementation
 
@@ -41,7 +41,7 @@ Built as the final project for **CS50P**, it allows you to **add, update, delete
 - **pyproject.toml** → Project metadata, dependencies, and packaging config.
 
 
-## 🚀 Usage
+##  Usage
 
 ```bash
 $ taskly add [-h] description
